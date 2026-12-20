@@ -1,0 +1,21 @@
+file,field,type,description
+truck_split_scenarios.csv,scenario_id,string,Scenario id.
+truck_split_scenarios.csv,order_yd3,number,Order yd3.
+truck_split_scenarios.csv,truck_capacity_yd3,number,Truck capacity yd3.
+truck_split_scenarios.csv,short_load_threshold_yd3,number,Short load threshold yd3.
+truck_split_scenarios.csv,short_load_fee_usd,number,Short load fee usd.
+truck_split_scenarios.csv,ready_mix_reference_usd_per_yd3,number,Ready mix reference usd per yd3.
+truck_split_scenarios.csv,fill_first_loads_yd3,string,Fill first loads yd3.
+truck_split_scenarios.csv,fill_first_truck_count,number,Fill first truck count.
+truck_split_scenarios.csv,fill_first_short_load_fee_usd,number,Fill first short load fee usd.
+truck_split_scenarios.csv,even_split_loads_yd3,string,Even split loads yd3.
+truck_split_scenarios.csv,even_split_truck_count,number,Even split truck count.
+truck_split_scenarios.csv,even_split_short_load_fee_usd,number,Even split short load fee usd.
+truck_split_scenarios.csv,fee_saving_usd,number,Fee saving usd.
+truck_split_scenarios.csv,recommended_strategy,string,Recommended strategy.
+truck_split_scenarios.csv,record_type,string,"Whether the row is source-listed, derived by formula or a synthetic scenario."
+truck_split_scenarios.csv,methodology_url,string,ConcreteSketch page documenting the formula and scope.
+scenario_parameters.csv,parameter,string,Parameter.
+scenario_parameters.csv,values,string,Values.
+scenario_parameters.csv,provenance,string,Provenance.
+scenario_parameters.csv,scope,string,"Applicability, exclusions and required field confirmation."

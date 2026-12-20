@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "concrete-dispatch-planner-cli"
+version = "1.0.0"
+description = "Multi-pour ready-mix dispatch planner with fill-first and even-split loads, short-load fees and truck timing. https://concretesketch.com/"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "ConcreteSketch contributors"}]
+keywords = ["ready mix concrete", "truck dispatch", "short load fee", "concrete delivery", "pour scheduling", "Python CLI"]
+dependencies = []
+
+[project.urls]
+Homepage = "https://concretesketch.com/"
+Source = "https://github.com/anleeylee/concrete-dispatch-planner-cli"
+Dataset = "https://www.kaggle.com/datasets/leeanleey/concrete-truck-split-scenarios"
+
+[project.scripts]
+concrete-dispatch-planner-cli = "concrete_dispatch_planner.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

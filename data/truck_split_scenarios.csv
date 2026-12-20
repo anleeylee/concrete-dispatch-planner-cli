@@ -1,0 +1,33 @@
+scenario_id,order_yd3,truck_capacity_yd3,short_load_threshold_yd3,short_load_fee_usd,ready_mix_reference_usd_per_yd3,fill_first_loads_yd3,fill_first_truck_count,fill_first_short_load_fee_usd,even_split_loads_yd3,even_split_truck_count,even_split_short_load_fee_usd,fee_saving_usd,recommended_strategy,record_type,methodology_url
+O2P75-C8-T5,2.75,8,5,150,150,2.75,1,150,2.75,1,150,0,fill_first,SYNTHETIC_ALGORITHM_SCENARIO,https://concretesketch.com/#compare
+O2P75-C8-T8,2.75,8,8,150,150,2.75,1,150,2.75,1,150,0,fill_first,SYNTHETIC_ALGORITHM_SCENARIO,https://concretesketch.com/#compare
+O2P75-C10-T5,2.75,10,5,150,150,2.75,1,150,2.75,1,150,0,fill_first,SYNTHETIC_ALGORITHM_SCENARIO,https://concretesketch.com/#compare
+O2P75-C10-T8,2.75,10,8,150,150,2.75,1,150,2.75,1,150,0,fill_first,SYNTHETIC_ALGORITHM_SCENARIO,https://concretesketch.com/#compare
+O4P75-C8-T5,4.75,8,5,150,150,4.75,1,150,4.75,1,150,0,fill_first,SYNTHETIC_ALGORITHM_SCENARIO,https://concretesketch.com/#compare
+O4P75-C8-T8,4.75,8,8,150,150,4.75,1,150,4.75,1,150,0,fill_first,SYNTHETIC_ALGORITHM_SCENARIO,https://concretesketch.com/#compare
+O4P75-C10-T5,4.75,10,5,150,150,4.75,1,150,4.75,1,150,0,fill_first,SYNTHETIC_ALGORITHM_SCENARIO,https://concretesketch.com/#compare
+O4P75-C10-T8,4.75,10,8,150,150,4.75,1,150,4.75,1,150,0,fill_first,SYNTHETIC_ALGORITHM_SCENARIO,https://concretesketch.com/#compare
+O5P5-C8-T5,5.5,8,5,150,150,5.5,1,0,5.5,1,0,0,fill_first,SYNTHETIC_ALGORITHM_SCENARIO,https://concretesketch.com/#compare
+O5P5-C8-T8,5.5,8,8,150,150,5.5,1,150,5.5,1,150,0,fill_first,SYNTHETIC_ALGORITHM_SCENARIO,https://concretesketch.com/#compare
+O5P5-C10-T5,5.5,10,5,150,150,5.5,1,0,5.5,1,0,0,fill_first,SYNTHETIC_ALGORITHM_SCENARIO,https://concretesketch.com/#compare
+O5P5-C10-T8,5.5,10,8,150,150,5.5,1,150,5.5,1,150,0,fill_first,SYNTHETIC_ALGORITHM_SCENARIO,https://concretesketch.com/#compare
+O8-C8-T5,8,8,5,150,150,8,1,0,8,1,0,0,fill_first,SYNTHETIC_ALGORITHM_SCENARIO,https://concretesketch.com/#compare
+O8-C8-T8,8,8,8,150,150,8,1,0,8,1,0,0,fill_first,SYNTHETIC_ALGORITHM_SCENARIO,https://concretesketch.com/#compare
+O8-C10-T5,8,10,5,150,150,8,1,0,8,1,0,0,fill_first,SYNTHETIC_ALGORITHM_SCENARIO,https://concretesketch.com/#compare
+O8-C10-T8,8,10,8,150,150,8,1,0,8,1,0,0,fill_first,SYNTHETIC_ALGORITHM_SCENARIO,https://concretesketch.com/#compare
+O12-C8-T5,12,8,5,150,150,8 + 4,2,150,6 + 6,2,0,150,even_split,SYNTHETIC_ALGORITHM_SCENARIO,https://concretesketch.com/#compare
+O12-C8-T8,12,8,8,150,150,8 + 4,2,150,6 + 6,2,300,-150,fill_first,SYNTHETIC_ALGORITHM_SCENARIO,https://concretesketch.com/#compare
+O12-C10-T5,12,10,5,150,150,10 + 2,2,150,6 + 6,2,0,150,even_split,SYNTHETIC_ALGORITHM_SCENARIO,https://concretesketch.com/#compare
+O12-C10-T8,12,10,8,150,150,10 + 2,2,150,6 + 6,2,300,-150,fill_first,SYNTHETIC_ALGORITHM_SCENARIO,https://concretesketch.com/#compare
+O18-C8-T5,18,8,5,150,150,8 + 8 + 2,3,150,6 + 6 + 6,3,0,150,even_split,SYNTHETIC_ALGORITHM_SCENARIO,https://concretesketch.com/#compare
+O18-C8-T8,18,8,8,150,150,8 + 8 + 2,3,150,6 + 6 + 6,3,450,-300,fill_first,SYNTHETIC_ALGORITHM_SCENARIO,https://concretesketch.com/#compare
+O18-C10-T5,18,10,5,150,150,10 + 8,2,0,9 + 9,2,0,0,fill_first,SYNTHETIC_ALGORITHM_SCENARIO,https://concretesketch.com/#compare
+O18-C10-T8,18,10,8,150,150,10 + 8,2,0,9 + 9,2,0,0,fill_first,SYNTHETIC_ALGORITHM_SCENARIO,https://concretesketch.com/#compare
+O24-C8-T5,24,8,5,150,150,8 + 8 + 8,3,0,8 + 8 + 8,3,0,0,fill_first,SYNTHETIC_ALGORITHM_SCENARIO,https://concretesketch.com/#compare
+O24-C8-T8,24,8,8,150,150,8 + 8 + 8,3,0,8 + 8 + 8,3,0,0,fill_first,SYNTHETIC_ALGORITHM_SCENARIO,https://concretesketch.com/#compare
+O24-C10-T5,24,10,5,150,150,10 + 10 + 4,3,150,8 + 8 + 8,3,0,150,even_split,SYNTHETIC_ALGORITHM_SCENARIO,https://concretesketch.com/#compare
+O24-C10-T8,24,10,8,150,150,10 + 10 + 4,3,150,8 + 8 + 8,3,0,150,even_split,SYNTHETIC_ALGORITHM_SCENARIO,https://concretesketch.com/#compare
+O31P5-C8-T5,31.5,8,5,150,150,8 + 8 + 8 + 7.5,4,0,7.875 + 7.875 + 7.875 + 7.875,4,0,0,fill_first,SYNTHETIC_ALGORITHM_SCENARIO,https://concretesketch.com/#compare
+O31P5-C8-T8,31.5,8,8,150,150,8 + 8 + 8 + 7.5,4,150,7.875 + 7.875 + 7.875 + 7.875,4,600,-450,fill_first,SYNTHETIC_ALGORITHM_SCENARIO,https://concretesketch.com/#compare
+O31P5-C10-T5,31.5,10,5,150,150,10 + 10 + 10 + 1.5,4,150,7.875 + 7.875 + 7.875 + 7.875,4,0,150,even_split,SYNTHETIC_ALGORITHM_SCENARIO,https://concretesketch.com/#compare
+O31P5-C10-T8,31.5,10,8,150,150,10 + 10 + 10 + 1.5,4,150,7.875 + 7.875 + 7.875 + 7.875,4,600,-450,fill_first,SYNTHETIC_ALGORITHM_SCENARIO,https://concretesketch.com/#compare

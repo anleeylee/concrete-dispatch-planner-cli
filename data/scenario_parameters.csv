@@ -1,0 +1,5 @@
+parameter,values,provenance,scope
+truck_capacity_yd3,8; 10,SCENARIO_INPUT,Illustrative mixer sizes; actual plant fleet varies.
+short_load_threshold_yd3,5; 8,SCENARIO_INPUT,"Plant-specific minimum load, not a universal rule."
+short_load_fee_usd,150,SITE_DEFAULT_EXAMPLE,Flat fee per under-minimum load for reproducible comparisons; not a market quote.
+ready_mix_reference_usd_per_yd3,150,SITE_DEFAULT_EXAMPLE,Reference rate only; no live regional price feed.

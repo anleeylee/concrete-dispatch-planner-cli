@@ -1,0 +1,143 @@
+{
+  "name": "concrete-truck-split-scenarios",
+  "title": "Concrete Ready-Mix Truck Split Scenarios",
+  "version": "1.0.0",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "homepage": "https://concretesketch.com/",
+  "resources": [
+    {
+      "name": "truck_split_scenarios",
+      "path": "truck_split_scenarios.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "scenario_id",
+            "type": "string"
+          },
+          {
+            "name": "order_yd3",
+            "type": "number"
+          },
+          {
+            "name": "truck_capacity_yd3",
+            "type": "number"
+          },
+          {
+            "name": "short_load_threshold_yd3",
+            "type": "number"
+          },
+          {
+            "name": "short_load_fee_usd",
+            "type": "number"
+          },
+          {
+            "name": "ready_mix_reference_usd_per_yd3",
+            "type": "number"
+          },
+          {
+            "name": "fill_first_loads_yd3",
+            "type": "string"
+          },
+          {
+            "name": "fill_first_truck_count",
+            "type": "number"
+          },
+          {
+            "name": "fill_first_short_load_fee_usd",
+            "type": "number"
+          },
+          {
+            "name": "even_split_loads_yd3",
+            "type": "string"
+          },
+          {
+            "name": "even_split_truck_count",
+            "type": "number"
+          },
+          {
+            "name": "even_split_short_load_fee_usd",
+            "type": "number"
+          },
+          {
+            "name": "fee_saving_usd",
+            "type": "number"
+          },
+          {
+            "name": "recommended_strategy",
+            "type": "string"
+          },
+          {
+            "name": "record_type",
+            "type": "string"
+          },
+          {
+            "name": "methodology_url",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "scenario_parameters",
+      "path": "scenario_parameters.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "parameter",
+            "type": "string"
+          },
+          {
+            "name": "values",
+            "type": "string"
+          },
+          {
+            "name": "provenance",
+            "type": "string"
+          },
+          {
+            "name": "scope",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "data_dictionary",
+      "path": "data_dictionary.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "file",
+            "type": "string"
+          },
+          {
+            "name": "field",
+            "type": "string"
+          },
+          {
+            "name": "type",
+            "type": "string"
+          },
+          {
+            "name": "description",
+            "type": "string"
+          }
+        ]
+      }
+    }
+  ]
+}
